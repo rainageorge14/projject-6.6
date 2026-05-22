@@ -103,3 +103,6 @@ The dashboard now clearly communicates:
 - when backend or network failures occur
 
 The interface is now significantly more production-ready and user-friendly.
+
+DEPLOYMENT URL:
+https://projject-6-6-git-main-rainageorge2-1782s-projects.vercel.app/
