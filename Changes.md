@@ -12,11 +12,13 @@ The original Orders Dashboard had several UX issues:
 - No summary metrics were available
 
 This created confusion for:
+
 - Operations managers
 - Warehouse staff
 - Customer service representatives
 
 Users could not understand:
+
 - if data was loading
 - if no orders existed
 - if filters caused empty results
@@ -29,11 +31,13 @@ Users could not understand:
 ## 1. Loading State
 
 Implemented:
+
 - Skeleton loading UI
 - Summary card placeholders
 - Table row placeholders
 
 Benefits:
+
 - Users understand data is loading
 - Prevents confusion and excessive refreshing
 - Improves perceived performance
@@ -43,6 +47,7 @@ Benefits:
 ## 2. Success State
 
 Implemented:
+
 - Structured orders table
 - Order ID
 - Customer Name
@@ -52,11 +57,13 @@ Implemented:
 - Priority Flag
 
 Added summary metrics:
+
 - Total orders
 - Total order value
 - Status breakdown
 
 Benefits:
+
 - Faster scanning of operational data
 - Better visibility into workflow
 - Improved decision making
@@ -66,12 +73,14 @@ Benefits:
 ## 3. Empty State
 
 Implemented:
+
 - Contextual empty state messaging
 - No orders available scenario
 - No matching filters scenario
 - Clear Filters button support
 
 Benefits:
+
 - Prevents users from assuming the app is broken
 - Provides guidance to users
 - Improves clarity
@@ -81,6 +90,7 @@ Benefits:
 ## 4. Error State
 
 Implemented:
+
 - Specific error handling
 - Network error messaging
 - Server error messaging
@@ -88,6 +98,7 @@ Implemented:
 - Retry button
 
 Benefits:
+
 - Gives users actionable feedback
 - Reduces frustration
 - Helps recovery from temporary issues
@@ -97,6 +108,7 @@ Benefits:
 # Overall UX Improvements
 
 The dashboard now clearly communicates:
+
 - when data is loading
 - when orders are available
 - when no results exist
@@ -106,3 +118,5 @@ The interface is now significantly more production-ready and user-friendly.
 
 DEPLOYMENT URL:
 https://projject-6-6-git-main-rainageorge2-1782s-projects.vercel.app/
+
+Final submission branch update
